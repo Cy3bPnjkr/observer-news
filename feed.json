@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "operator": {
+    "name": "Observer operator",
+    "lastRun": null
+  },
+  "dispatches": [
+    {
+      "id": "meeting-quick",
+      "publishedAt": "2026-12-21T09:12:00Z",
+      "division": "Workplace",
+      "headline": "Meeting described as quick enters second hour",
+      "fact": "",
+      "source": null,
+      "remark": "Attendees report the phrase “just to circle back” was used in full view of everyone. Morale is holding. Biscuits are not.",
+      "video": "",
+      "image": "",
+      "sample": true
+    },
+    {
+      "id": "app-update",
+      "publishedAt": "2026-12-20T17:40:00Z",
+      "division": "Technology",
+      "headline": "App improves experience by moving the button",
+      "fact": "",
+      "source": null,
+      "remark": "The button was where people expected it. This has been corrected.",
+      "video": "",
+      "image": "",
+      "sample": true
+    },
+    {
+      "id": "terms",
+      "publishedAt": "2026-12-20T08:05:00Z",
+      "division": "Technology",
+      "headline": "Citizen reads terms and conditions, emerges changed",
+      "fact": "",
+      "source": null,
+      "remark": "They are resting comfortably and no longer use the word “agree” in conversation.",
+      "video": "",
+      "image": "",
+      "sample": true
+    },
+    {
+      "id": "strategy",
+      "publishedAt": "2026-12-19T14:30:00Z",
+      "division": "Power",
+      "headline": "Strategy document found to contain strategy",
+      "fact": "",
+      "source": null,
+      "remark": "Page 41 is being examined by specialists. Early reports suggest a verb.",
+      "video": "",
+      "image": "",
+      "sample": true
+    },
+    {
+      "id": "weather",
+      "publishedAt": "2026-12-19T07:00:00Z",
+      "division": "Nature",
+      "headline": "Rain falls in Britain. Britain surprised",
+      "fact": "",
+      "source": null,
+      "remark": "A nation with four hundred words for drizzle has once again been caught without a coat. We sell coats.",
+      "video": "",
+      "image": "",
+      "sample": true
+    },
+    {
+      "id": "queue",
+      "publishedAt": "2026-12-18T12:20:00Z",
+      "division": "Society",
+      "headline": "Two strangers acknowledge the length of a queue",
+      "fact": "",
+      "source": null,
+      "remark": "Eyebrows were raised. A small nod followed. It is the closest thing we have to a parade, and all are invited.",
+      "video": "",
+      "image": "",
+      "sample": true
+    }
+  ]
+}
